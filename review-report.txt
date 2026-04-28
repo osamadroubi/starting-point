@@ -1,0 +1,14 @@
+Review report for 2.5.0
+
+Checked and cleaned:
+- point-start-path.html: visitor-facing offer copy only.
+- payment.html: no placeholder copy; set to noindex.
+- privacy.html and terms.html: replaced temporary text.
+- llms.txt: public pages only; no workspace details.
+- site-config.json: no internal workspace object.
+- CHANGELOG and README updated.
+
+Pending before production:
+- Replace yourdomain.com with the final domain.
+- Protect client-workspace/ with password, Access, or membership if deployed.
+- Decide final price and payment method before creating a checkout page.

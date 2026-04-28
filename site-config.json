@@ -1,0 +1,24 @@
+{
+  "version": "2.5.1",
+  "brand_ar": "نقطة بداية",
+  "visual_mark": "YOU",
+  "main_message": "حوّل ما تعرفه إلى حل واضح يفهمه من يحتاجه ويعرف كيف يطلبه.",
+  "supporting_message": "دون أن تضطر إلى شرح نفسك كل مرة من نقطة البداية، وبطريقة تختزلك أو لا تعبّر عن جوهرك.",
+  "domain": "https://yourdomain.com",
+  "primary_audience": "أي شخص لديه معرفة أو مهارة أو تجربة أو خدمة ويريد تحويلها إلى حل واضح يفهمه الشخص المناسب حسب مرحلته الحالية.",
+  "preferred_language": [
+    "الشخص المناسب",
+    "من يحتاج ما تقدمه",
+    "حل واضح",
+    "نقطة البداية حسب مرحلتك"
+  ],
+  "release_name": "whatsapp application flow + deploy safety patch",
+  "brand": "نقطة بداية",
+  "free_guide": "pages/free-guide.html",
+  "path_page": "pages/point-start-path.html",
+  "application_page": "pages/apply.html",
+  "public_payment_flow": "apply first; payment details after fit is confirmed",
+  "whatsapp_number": "963962090799",
+  "whatsapp_qr_link": "https://wa.me/qr/7AEH26QDS3ZRK1",
+  "application_flow": "application form prepares a WhatsApp message for the visitor to send manually"
+}
